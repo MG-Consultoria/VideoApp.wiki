@@ -58,7 +58,7 @@ ATIVO-ENVIADO-ORGANIZAÇÃO:
 ***
 ### 1o acesso:
 * Baixa o APP e instala;
-* Faz login com Facebook, Gmail, Email;
+* Faz login com Facebook, Gmail ou Email;
 * Informa se aceita receber mensagem por WhatsApp;
 * Define senha SENHA-USU;
 * Informa PASSTHRU-ORG para vincular-se a uma organização;
@@ -71,3 +71,6 @@ ATIVO-ENVIADO-ORGANIZAÇÃO:
 ** Se HTML5: Play
 * Permitir feedback: 0 a 5 estrelas (barra deslizante) e registrar em ;
 * Manter organizado no APP os push data permitindo filtro por ÁREA-INTERESSE-USUÁRIO // ID-AI, alfa, 8;
+
+
+Certo, preciso de uma App de push para play de vídeo linkado do YouTube, áudio em streaming de meu site e texto html. Com login e senha e controle de Bush por grupo de usuário e área de interesse.
