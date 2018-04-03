@@ -81,3 +81,4 @@ ATIVO-ENVIADO-ORGANIZAÇÃO:
 * Acesso por login e senha;
 * Controle de push por organização e área de interesse.
 ---
+Anexos: Modelo ER em PNG e arquivo de modelagem do MySQL Workbench.
