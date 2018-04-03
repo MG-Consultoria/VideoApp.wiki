@@ -1,5 +1,6 @@
 # Caso de uso:
 ## 1) Cadastros prévios (backend):
+### Sistema de manutenção das tabelas abaixo com devidas persistências e tratamento dos relacionamentos.
 ***
 ### Tabelas:
 ORGANIZAÇÃO:
@@ -25,32 +26,34 @@ USUÁRIO:
 * IMAGEM-USU, imagem
 * SENHA-USU, alfa, 10
 * INTERVALO-USU, inteiro
-
-ÁREA-INTERESSE-ORGANIZAÇÃO:
-* ID-AI, alfa, 8
-* ID-ORG, alfa, 8
-
-ÁREA-INTERESSE-USUÁRIO:
-* ID-AI, alfa, 8
-* ID-USU, alfa, 8
+* FLAG-EMAIL-USU-VÁLIDO, alfa, 1
 
 ATIVOS:
 * ID-ATV, alfa, 8
+* ÁREA-INTERESSE_ID-AI, alfa, 8
 * DESCRIÇÃO-ATV, texto, 1000
 * LINK-ATV, alfa, 1000
 * FLAG-DISPONÍVEL-ATV, binário
 * DATA-HORA-ATV, data
 
+ÁREA-INTERESSE-ORGANIZAÇÃO:
+* ÁREA-INTERESSE_ID-AI, alfa, 8
+* ORGANIZAÇÃO_ID-ORG, alfa, 8
+
+ÁREA-INTERESSE-USUÁRIO:
+* ÁREA-INTERESSE_ID-AI, alfa, 8
+* ÁREA-INTERESSE_ID-USU, alfa, 8
+
 ATIVO-ENVIADO-USUÁRIO:
-* ID-ATV-AU, alfa, 8
-* ID-USU-AU, alfa, 8
+* USUÁRIO_ID-USU, alfa, 8
+* ATIVOS_ID-ATV, alfa, 8
 * DATA-HORA-ENVIO-AU, data
 * FLAG-DISPONÍVEL-AU, binário
 * FEEDBACK-AU, inteito
 
 ATIVO-ENVIADO-ORGANIZAÇÃO:
-* ID-ATV-AO, alfa, 8
-* ID-ORG-AO, alfa, 8
+* ATIVOS_ID-ATV, alfa, 8
+* ORGANIZAÇÃO_ID-ORG, alfa, 8
 * DATA-HORA-ENVIO-AO, data
 * FLAG-DISPONÍVEL-AO, binário
 
@@ -59,18 +62,21 @@ ATIVO-ENVIADO-ORGANIZAÇÃO:
 ### 1o acesso:
 * Baixa o APP e instala;
 * Faz login com Facebook, Gmail ou Email;
-* Informa se aceita receber mensagem por WhatsApp;
+* Informa se aceita receber mensagem por WhatsApp, CAPTURA NÚMERO DO WhatsApp;
 * Define senha SENHA-USU;
 * Informa PASSTHRU-ORG para vincular-se a uma organização;
 * Informa INTERVALO-USU que deseja receber notificações push (em dias);
 
 ### Uso:
 * Recebe push para acessar conteúdo enviado;
-** Se Vídeo: Play
-** Se Audio: Play
-** Se HTML5: Play
-* Permitir feedback: 0 a 5 estrelas (barra deslizante) e registrar em ;
-* Manter organizado no APP os push data permitindo filtro por ÁREA-INTERESSE-USUÁRIO // ID-AI, alfa, 8;
+** Se Vídeo: Opção de Play imediato
+** Se Audio: Opção de Play imediato
+** Se HTML5: Abrir imediatamente
+* Permitir feedback: 0 a 5 estrelas (barra deslizante) e registrar em FEEDBACK-AU;
+* Manter organizado no APP os push por data permitindo filtro por ÁREA-INTERESSE-USUÁRIO // ÁREA-INTERESSE_ID-AI, alfa, 8;
 
-
-Certo, preciso de uma App de push para play de vídeo linkado do YouTube, áudio em streaming de meu site e texto html. Com login e senha e controle de Bush por grupo de usuário e área de interesse.
+#Em resumo:
+*App de push para play de vídeo linkado do YouTube, áudio em streaming de meu site e texto html;
+*Acesso por login e senha;
+*Controle de push por organização e área de interesse.
+---
