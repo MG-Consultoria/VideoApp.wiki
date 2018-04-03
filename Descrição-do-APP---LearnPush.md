@@ -75,7 +75,7 @@ ATIVO-ENVIADO-ORGANIZAÇÃO:
 * Permitir feedback: 0 a 5 estrelas (barra deslizante) e registrar em FEEDBACK-AU;
 * Manter organizado no APP os push por data permitindo filtro por ÁREA-INTERESSE-USUÁRIO // ÁREA-INTERESSE_ID-AI, alfa, 8;
 
-#Em resumo:
+# Em resumo:
 ***
 * App de push para play de vídeo linkado do YouTube, áudio em streaming de meu site e texto html;
 * Acesso por login e senha;
