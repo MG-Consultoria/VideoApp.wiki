@@ -76,7 +76,8 @@ ATIVO-ENVIADO-ORGANIZAÇÃO:
 * Manter organizado no APP os push por data permitindo filtro por ÁREA-INTERESSE-USUÁRIO // ÁREA-INTERESSE_ID-AI, alfa, 8;
 
 #Em resumo:
-*App de push para play de vídeo linkado do YouTube, áudio em streaming de meu site e texto html;
-*Acesso por login e senha;
-*Controle de push por organização e área de interesse.
+***
+* App de push para play de vídeo linkado do YouTube, áudio em streaming de meu site e texto html;
+* Acesso por login e senha;
+* Controle de push por organização e área de interesse.
 ---
